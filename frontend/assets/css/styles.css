@@ -1,0 +1,132 @@
+html{
+    font-size: 10px;
+}
+
+body{
+    font-family: "Montserrat",sans-serif;
+    font-size: 1.6r;
+    background: #EEF1F6;
+    color: #333;
+}
+
+.layout{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4rem 2 r4m;
+
+}
+
+.layout_main{
+    width: 60rem;
+    background-color: white;
+    padding: 3rem 4rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0,0.1)
+}
+
+.main_title{
+    text-aling:center;
+    margin-buttom:3rem;
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: #2b4c7e;
+}
+
+.main_imput{
+    width: 100%;
+    padding: 2rem 0;
+}
+
+.input_container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+}
+
+.input_tag{
+    display:  flex;
+    align-items:center;
+    padding: 1rem;
+    border-radius: 8px;
+    color: white;
+    background:linear-gradient(135deg,#64C5FF,#569CF0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0,0.1);
+    transition: all 150ms ease;
+    
+}
+
+.input_tag:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.tag_text{
+    font-weight: 500;
+}
+
+.input_tag > .fa-solid{
+    cursor:pointer;
+    margin-left: 0.8rem;
+    font-size: 1.4rem;
+    opacity: 0.8;
+}
+
+.input_write{
+    min-width: 12rem;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    background-color: #F5F9FC;
+}
+
+.input_write:focus{
+    outline:none;
+    border-color: #569CF0;
+}
+
+.main_btn{
+    width: 100%;
+    margin-top: 1rem;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: none;
+     background:linear-gradient(135deg,#449FFA,#2D4E82);
+     color: white;
+     font-size: 1.7rem;
+     font-weigth: 600;
+     cursor: pointer;
+     transition: all 150ms ease;
+}
+
+.main_btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 10px  #ccc;
+}
+
+.main_text{
+    margin-top: 2.5rem;
+    font-weight: 500;
+    color: #666;
+    font-size: 1.6rem;
+    background: #F4F7FC;
+    padding: 1.8rem;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 0px 3px 5px #ddd;
+    line-height: 1.6;
+}
+
+.article_containe-img{
+    width: 100%;
+    height: 30rem;
+    margin-top:  3rem;
+    border-radius:8px;
+    background-image: url("../img/article-1.jpg");
+    background-size:cover; 
+    background-position: 50% 87%;
+    box-shadow: 0 8px 20px;;
+
+}
