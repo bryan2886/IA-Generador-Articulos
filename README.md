@@ -98,7 +98,3 @@ Para eliminar una etiqueta, haz clic en el icono **×** junto a ella.
 }
 ```
 
-## Notas
-
-- El archivo `.env` **no debe subirse a Git**. Asegúrate de incluirlo en `.gitignore`.
-- La carpeta `node_modules/` tampoco debe subirse a Git.
